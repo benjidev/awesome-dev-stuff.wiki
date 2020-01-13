@@ -34,5 +34,8 @@
 # Books to read
 * https://scrumandkanban.co.uk/links/books/
 
+# Testing to read
+* https://martinfowler.com/testing/
+
 
 
