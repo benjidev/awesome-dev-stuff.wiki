@@ -22,6 +22,7 @@
 
 # Books to read
 * https://pragprog.com/book/rjnsd/the-nature-of-software-development
+* https://scrumandkanban.co.uk/links/books/
 
 # Azure Stuff to read
 * https://azure.microsoft.com/en-gb/services/event-grid/
@@ -30,9 +31,6 @@
 * https://thenewstack.io/container-native-application-development-in-2018-an-oracle-executives-take/
 * https://docs.microsoft.com/en-au/azure/dev-spaces/
 * https://perchrunway.com/blog/2017-01-19-getting-started-with-docker-for-local-development
-
-# Books to read
-* https://scrumandkanban.co.uk/links/books/
 
 # Testing to read
 * https://martinfowler.com/testing/
