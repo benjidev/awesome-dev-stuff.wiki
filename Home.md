@@ -11,6 +11,10 @@
 * https://github.com/elsewhencode/project-guidelines
 * Programming for kids https://scratch.mit.edu/about
 
+# team org stuff
+* Scrum is dead  https://link.medium.com/JiJKDQ3Gnqb some good looking sub links
+* Product vs feature teams https://www.svpg.com/product-vs-feature-teams/
+
 # AI stuff (mostly to-read)
 * https://www.fast.ai/
 * https://www.oreilly.com/learning/hello-tensorflow
