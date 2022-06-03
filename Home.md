@@ -1,6 +1,5 @@
-[Article Summaries](https://github.com/benjidev/awesome-dev-stuff/wiki/Article-summaries)
-
-[People](https://github.com/benjidev/awesome-dev-stuff/wiki/People)
+* [Article Summaries](https://github.com/benjidev/awesome-dev-stuff/wiki/Article-summaries)
+* [People](https://github.com/benjidev/awesome-dev-stuff/wiki/People)
 
 # Themes
 * [Agile Discontent](https://github.com/benjidev/awesome-dev-stuff/wiki/Agile-Discontent)
