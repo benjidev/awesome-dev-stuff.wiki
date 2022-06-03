@@ -1,1 +1,1 @@
-TODO
+* [Martin Fowler argues](https://github.com/benjidev/awesome-dev-stuff/wiki/Article-Summary---The-State-of-Agile-Software-in-2018---Martin-Fowler#agile-industrial-complex) that having process consultants telling teams the one best way is not agile, rather teams should be deciding for themselves the best way to operate, it should be evolving its process, it should be picking what fits its context. He states that reflection is critical but formal retros are not mandatory
