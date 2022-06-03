@@ -1,8 +1,8 @@
 [Article Summaries](https://github.com/benjidev/awesome-dev-stuff/wiki/Article-summaries)
 
 # Themes
-[Agile Discontent](https://github.com/benjidev/awesome-dev-stuff/wiki/Agile-Discontent)
-[Technical Excellence](https://github.com/benjidev/awesome-dev-stuff/wiki/Technical-excellence)
+* [Agile Discontent](https://github.com/benjidev/awesome-dev-stuff/wiki/Agile-Discontent)
+* [Technical Excellence](https://github.com/benjidev/awesome-dev-stuff/wiki/Technical-excellence)
 
 # FE stuff
 * https://rscss.io
