@@ -1,5 +1,8 @@
 [Article Summaries](https://github.com/benjidev/awesome-dev-stuff/wiki/Article-summaries)
 
+# Themes
+[Agile Discontent](https://github.com/benjidev/awesome-dev-stuff/wiki/Agile-Discontent)
+
 # FE stuff
 * https://rscss.io
 * https://clarity.design/
