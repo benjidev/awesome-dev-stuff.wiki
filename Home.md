@@ -46,6 +46,7 @@
 
 # Testing to read
 * https://martinfowler.com/testing/
+* Testing framework from Microsoft https://playwright.dev/
 
 
 
