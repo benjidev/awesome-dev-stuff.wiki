@@ -18,6 +18,7 @@
 * https://trunkbaseddevelopment.com/
 * https://github.com/elsewhencode/project-guidelines
 * Programming for kids https://scratch.mit.edu/about
+* List of engineeing blogs https://github.com/kilimchoi/engineering-blogs
 
 # team org stuff
 * Scrum is dead  https://link.medium.com/JiJKDQ3Gnqb some good looking sub links
