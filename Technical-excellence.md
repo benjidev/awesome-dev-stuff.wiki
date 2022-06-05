@@ -1,5 +1,7 @@
 We've got to pay attention to ... technical skills, and we have to think about how do we nurture those, how do they grow, how do we make them important - Martin Fowler
 
+## Testing and TDD
+[Testing and TDD](https://github.com/benjidev/awesome-dev-stuff/wiki/TDD-&-Testing) discussed further here.
 
 ## Refactoring
 ### [Marin Fowler argues](https://github.com/benjidev/awesome-dev-stuff/wiki/Article-Summary---The-State-of-Agile-Software-in-2018---Martin-Fowler#agile-industrial-complex) refactoring is a key technical skill, recommends his book on the subject
