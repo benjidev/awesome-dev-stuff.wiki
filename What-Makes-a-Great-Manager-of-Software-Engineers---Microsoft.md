@@ -24,15 +24,17 @@ The study grouped the attributes (excluding the two enabling attributes of being
 
 ### Cultivating the Individual
 
+Cultivating the individual (and the team) grows effective decision making skills, getting an engineer from good to great.
+
 #### Enables Autonomy
-Engineers should be seen and treated as experts in their fields, given as much scope as possible to own decisions on tasks and tools. Manager gets involved in **Guiding the team** and **Driving Alignment**. Collectively the team should decide on Coding Conventions and development process. 
+Engineers should be seen and treated as experts in their fields, given as much scope as possible to own decisions on tasks and tools. Manager gets involved in **Guiding the team** and **Driving Alignment**. Collectively the team should decide on Coding Conventions and development process. Trust and support the teams decisions.
 
 #### Supports Experimentation
 Experimentation is crucial for developing new skills, both from an individual and a team practice level. Experimentation must be safe, i.e. both technically safe from a bugs & tech debt perspective but also psychologically safe, it should be fine if an experiment fails.
 
 #### Grows Talent
 
-The first two attributes autonomy and experimentation support growing talent. Three other ways to grow talent: Provide challenging work; providing timely and actionable feedback; Creating experiences for engineer to learn on the job ^(how is this different from provide challenging work?)
+The first two attributes autonomy and experimentation support growing talent. Other ways to grow talent: Provide challenging work; providing timely and actionable feedback; Creating experiences for engineer to learn on the job ^(how is this different from provide challenging work?); Suggests relevant training
 
 ### Cultivating the team
 
@@ -42,5 +44,11 @@ Demonstrate the rules, norms, and habits of the team, and create “what this te
 _“We have a culture of openness in the team; very open conversations about what works and what we should improve.”_
 
 Another example attitudes towards quality _"Messaging to the team that ‘our goal is to ship a product with 0 known bugs’ is a very aspirational goal, but it should be everybody’s goal. ... there should be no concept in people’s head that it’s okay to ship with bugs."_
+
+#### Guides the team
+Coaching developers on quality aspects; implementation decisions are left to engineers, but the manager ensures that software quality aspects like reliability, scalability, availability, and extensibility are considered. Keeping the Autonomy attribute in mind, asking open ended questions which guide the team to an outcome is a good approach, help the engineer build independent decisions making skills. Team must be convinced by the direction otherwise moral will drop. 
+
+
+
 
 
