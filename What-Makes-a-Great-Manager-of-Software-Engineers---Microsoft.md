@@ -1,0 +1,46 @@
+https://www.microsoft.com/en-us/research/publication/what-makes-a-great-manager-of-software-engineers/
+
+https://www.microsoft.com/en-us/research/uploads/prod/2018/06/kalliamvakou-tse-2018.pdf
+
+https://ieeexplore.ieee.org/document/8094304
+
+Academic research from Microsoft into the attributes that make a Great Engineering Manager
+
+# The Framework
+
+Through interviews with current employees of Microsoft the researchers identified 15 attributes, and grouped them into Enablers, and Functions across different levels of interactions.
+
+## The Enablers
+
+The two enabling attributes of a "Great Manager" are "Is Available" and "Is Technical". Not much is said in the study about "Is Available" as it reasonably self explanatory, a manager who is stretched too thin to be responsive to their team cannot do the job well. "Is Technical" is discussed in some detail but the essence of the finding is that they should be technical enough to enable the other attributes but do not have to be the most technical person in the team. They went further by stratifying managers into "Technical Managers" and "Social Managers" and indicated that the social aspect of management was more important than the technical. i.e. A Manager with excellent social skills and average technical skills was better than the reverse, one with excellent technical skills and average social skills. In the ranking of attributes "Is Technical" came 14/15. Example of technical enough, would be able to understand the issues in the team to be able to advocate on their behalf, to be able to guide the teams towards desired outcomes, and to be able to clear the path to execution.
+
+## The Levels of Interactions
+
+The study grouped the attributes into two levels of interaction, With the Individual and With the Team/Organisation. 
+
+## The Functions of a Manager
+
+The study grouped the attributes (excluding the two enabling attributes of being available and technical) into three functions of a manager: Cultivating, Motivating, Mediating. 
+
+### Cultivating the Individual
+
+#### Enables Autonomy
+Engineers should be seen and treated as experts in their fields, given as much scope as possible to own decisions on tasks and tools. Manager gets involved in **Guiding the team** and **Driving Alignment**. Collectively the team should decide on Coding Conventions and development process. 
+
+#### Supports Experimentation
+Experimentation is crucial for developing new skills, both from an individual and a team practice level. Experimentation must be safe, i.e. both technically safe from a bugs & tech debt perspective but also psychologically safe, it should be fine if an experiment fails.
+
+#### Grows Talent
+
+The first two attributes autonomy and experimentation support growing talent. Three other ways to grow talent: Provide challenging work; providing timely and actionable feedback; Creating experiences for engineer to learn on the job ^(how is this different from provide challenging work?)
+
+### Cultivating the team
+
+#### Builds the team Culture
+Demonstrate the rules, norms, and habits of the team, and create “what this team believes in” with input from the team.
+
+_“We have a culture of openness in the team; very open conversations about what works and what we should improve.”_
+
+Another example attitudes towards quality _"Messaging to the team that ‘our goal is to ship a product with 0 known bugs’ is a very aspirational goal, but it should be everybody’s goal. ... there should be no concept in people’s head that it’s okay to ship with bugs."_
+
+
