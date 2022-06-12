@@ -65,7 +65,7 @@ Understand each engineer’s strengths and weaknesses, value diverse perspective
 
 _“discover what is unique about each person and then capitalize on it”_
 
-`To me this is the flip-side of the coin to *Builds a relationship with each team member*, with this one having a particular focus on work preferences, skills, and has a more actionable aspect to it.`
+`To me this is the flip-side of the coin to **Builds a relationship with each team member**, with this one having a particular focus on work preferences, skills, and has a more actionable aspect to it.`
 
 ## Motivating the team
 
