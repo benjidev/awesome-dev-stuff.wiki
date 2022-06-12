@@ -56,6 +56,40 @@ Show appreciation for the engineers contributions, Holds self accountable for te
 #### Builds a relationship with each team member
 Care for your engineers as people. Knowing about personal interests beyond work helps create common ground and empathy between the developer and the engineering manager; it contributes to motivate engineers, and helps build trust with the engineering manager. Related to concept of _Employee perceived fit_ (from other literature) which has been found to correlate to organizational commitment, job satisfaction, and turnover intention.
 
+#### Recognizes individuality
+Understand each engineer’s strengths and weaknesses, value diverse perspectives in the team, and fine tune the definition of success to each individual’s talents and interests.  Tailor the work to the interests and skills of the engineer, and build a team with complementing skills.
+
+_“discover what is unique about each person and then capitalize on it”_
+
+`To me this is the flip-side of the coin to *Builds a relationship with each team member*, with this one having a particular focus on work preferences, skills, and has a more actionable aspect to it.`
+
+### Motivating the team
+
+#### Maintains a positive working environment - No. 1 Attribute.
+Provides flexibility to balance work and personal life, energize the team through organizing events, celebrate team successes, and ensure good morale.  
+
+`Used to be lunches and cakes, how to do this with a covid shy team.`
+
+One example is the flexibility to achieve work-life balance; it signals a manager personally interested and invested in the well-being of the engineer beyond the professional level. A second example of maintaining a positive working environment is energizing the team. One of the managers mentioned that the general feeling in the stand up meetings shows the team’s health. Finally, echoing the trait of showing appreciation on the individual level, managers pointed out that celebrating team successes is good for morale, and linked it to job satisfaction.
+
+Engineers also described the importance of having a positive working environment, sometimes even more so than the work they do.
+
+Related to _Employee perceived fit_ (as discussed earlier) found to correlate to organizational commitment, job satisfaction, and turnover intention
+
+#### Inspires the team
+Be viewed as a leader, respond in situations individually rather than have general approaches, and demonstrate passion about their work, their team, and the company.
+
+* This attribute was more valued by managers than engineers. :) 
+
+### Mediating for the individual
+
+#### Clears path to execution
+Shield the engineer from randomization, remove distractions and blockers, and help to resolve issues or conflicts.
+
+Any type of interruption can be detrimental to the engineers’ productivity
+
+"Giving [engineers] the space to focus is important, just be the person that tells other people to go away. Defend their time"
+
 
 
 
