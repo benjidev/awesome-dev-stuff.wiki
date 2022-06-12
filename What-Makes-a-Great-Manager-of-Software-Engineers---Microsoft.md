@@ -4,7 +4,8 @@ https://www.microsoft.com/en-us/research/uploads/prod/2018/06/kalliamvakou-tse-2
 
 https://ieeexplore.ieee.org/document/8094304
 
-Academic research from Microsoft into the attributes that make a Great Engineering Manager
+This is my personal summary of Academic research from Microsoft into the attributes that make a Great Engineering Manager, credit to authors of the research Eirini Kalliamvakou, Christian Bird,
+Thomas Zimmermann, Andrew Begel, Robert DeLine, Daniel M. German,
 
 # The Framework
 
