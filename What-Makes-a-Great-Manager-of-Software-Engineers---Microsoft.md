@@ -22,6 +22,9 @@ The study grouped the attributes into two levels of interaction, With the Indivi
 
 The study grouped the attributes (excluding the two enabling attributes of being available and technical) into three functions of a manager: Cultivating, Motivating, Mediating. 
 
+![a visual representation of what is discussed clearly in the rest of this summary.](https://github.com/benjidev/awesome-dev-stuff/raw/master/images/MS%20great%20managers%20research/MS%20great%20managers%20framework.png)
+
+
 # The attributes
 ## Cultivating the Individual
 
@@ -125,6 +128,6 @@ part of their autonomy on implementation.
 # Relative importance
 
 As per the research the relative importance of the attributes as viewed by the research participants:
-
+![Atributes ordered from most important to least, Positive work environment, grows talent, enables autonomy, promotes fairness, recognizes individuality, inspires team, supports experimentation, clears path to execution,  drives alignment, builds culture, guides team, is available, facilitates interaction, is technical, builds relationships.  ](https://github.com/benjidev/awesome-dev-stuff/raw/master/images/MS%20great%20managers%20research/MS%20great%20manager%20relative%20importance.png)
 
 
