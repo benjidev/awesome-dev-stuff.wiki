@@ -48,6 +48,14 @@ Another example attitudes towards quality _"Messaging to the team that ‘our go
 #### Guides the team
 Coaching developers on quality aspects; implementation decisions are left to engineers, but the manager ensures that software quality aspects like reliability, scalability, availability, and extensibility are considered. Keeping the Autonomy attribute in mind, asking open ended questions which guide the team to an outcome is a good approach, help the engineer build independent decisions making skills. Team must be convinced by the direction otherwise moral will drop. 
 
+### Motivating the individual
+
+#### Promotes fairness
+Show appreciation for the engineers contributions, Holds self accountable for teams progress, "public praise; private correction" this builds trust, and safety allowing engineers to be candid with challenges. Public appreciation, e.g. email to team and to upper management helps build engineers profile in the org. Related to concept of _Perception of procedural justice_ (from other literature) which is correlated with job satisfaction and with performance.
+
+#### Builds a relationship with each team member
+Care for your engineers as people. Knowing about personal interests beyond work helps create common ground and empathy between the developer and the engineering manager; it contributes to motivate engineers, and helps build trust with the engineering manager. Related to concept of _Employee perceived fit_ (from other literature) which has been found to correlate to organizational commitment, job satisfaction, and turnover intention.
+
 
 
 
