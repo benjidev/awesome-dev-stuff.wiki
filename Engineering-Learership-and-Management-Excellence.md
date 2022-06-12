@@ -1,0 +1,2 @@
+* [Checkin check list](https://github.com/benjidev/awesome-dev-stuff/wiki/Engineering-manager-direct-report-1-to-1-check-in-checklist)
+* [Attributes of a great manager](https://github.com/benjidev/awesome-dev-stuff/wiki/What-Makes-a-Great-Manager-of-Software-Engineers---Microsoft)
