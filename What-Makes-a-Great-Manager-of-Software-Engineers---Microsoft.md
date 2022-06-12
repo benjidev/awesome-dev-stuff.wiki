@@ -90,6 +90,10 @@ Any type of interruption can be detrimental to the engineers’ productivity
 
 "Giving [engineers] the space to focus is important, just be the person that tells other people to go away. Defend their time"
 
+Developers and managers see the great engineering manager shielding the team from changing requirements (“randomization”, in corporate lingo), and manage upwards to negotiate workload. Through insulation from randomization, the engineering manager helps the team maintain its collective flow and performance.
+
+** More
+
 
 
 
