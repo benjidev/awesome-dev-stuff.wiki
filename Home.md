@@ -4,6 +4,7 @@
 # Themes
 * [Agile Discontent](https://github.com/benjidev/awesome-dev-stuff/wiki/Agile-Discontent)
 * [Technical Excellence](https://github.com/benjidev/awesome-dev-stuff/wiki/Technical-excellence)
+* [Eng Leadership Excellence](https://github.com/benjidev/awesome-dev-stuff/wiki/Engineering-Learership-and-Management-Excellence)
 * [Feature team vs. Product team](https://github.com/benjidev/awesome-dev-stuff/wiki/Feature-Team-vs.-Product-Team)
 
 # FE stuff
